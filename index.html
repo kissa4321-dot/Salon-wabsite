@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Beauty Studio | Luxury Beauty Studio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Overlay -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <div id="loader">
+    <div class="loader-circle"></div>
+  </div>
+  <!-- Header -->
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <i class="fa-solid fa-spa"></i>
+        </div>
+        <div>
+          <h2>Aura Beauty Studio</h2>
+          <span>Beauty • Hair • Makeup</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-btns">
+        <a href="#gallery" class="btn btn-outline">Explore</a>
+        <a href="#booking" class="btn btn-primary">Book Appointment</a>
+        <div class="menu-toggle" id="menuToggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#reviews" class="mobile-link">Reviews</a></li>
+      <li><a href="#booking" class="mobile-link">Booking</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <div class="mobile-btns">
+      <a href="#gallery" class="btn btn-outline mobile-link">Explore Gallery</a>
+      <a href="#booking" class="btn btn-primary mobile-link">Book Now</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="section soft-section" id="home">
+    <div class="container">
+      <div class="hero-box reveal">
+        <div class="hero-text">
+          <span class="hero-tag">Luxury Beauty & Self-Care Experience</span>
+          <h1 class="hero-title">Reveal Your <br>Natural Glow</h1>
+          <p>
+            Discover premium salon services designed to enhance your beauty with elegance,
+            confidence, and care — from flawless makeup to stunning hair transformations.
+          </p>
+
+          <div class="hero-meta">
+            <div><i class="fa-solid fa-phone"></i> +92 300 1234567</div>
+            <div><i class="fa-solid fa-location-dot"></i> Beauty Street, Your City</div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">Book Appointment</a>
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <h3>500+</h3>
+              <span>Happy Clients</span>
+            </div>
+            <div class="stat">
+              <h3>5+</h3>
+              <span>Years Experience</span>
+            </div>
+            <div class="stat">
+              <h3>100+</h3>
+              <span>Bridal Makeovers</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <div class="floating-card top">
+            <h4>Bridal & Party Looks</h4>
+            <p>Elegant makeup and styling tailored for your special moments.</p>
+          </div>
+
+          <div class="hero-shape">
+            <div class="hero-slider">
+              <div class="hero-slide active">
+                <img src="image.png" alt="Salon Beauty 1">
+              </div>
+              <div class="hero-slide">
+                <img src="image copy.png" alt="Salon Beauty 2">
+              </div>
+              <div class="hero-slide">
+                <img src="image copy 2.png" alt="Salon Beauty 3">
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card bottom">
+            <h4>Premium Beauty Care</h4>
+            <p>Luxury treatments for hair, skin, and complete confidence.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section soft-section" id="about">
+    <div class="container about-grid">
+      <div class="about-image reveal">
+        <div class="main-img">
+          <img src="image copy 3.png" alt="About Salon">
+        </div>
+        <div class="about-badge">
+          <h4>Premium Care</h4>
+          <span>Elegant • Relaxing • Professional</span>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">Where Beauty Meets Confidence</h2>
+        <p class="section-text">
+          At Noor Salon, we believe beauty is more than appearance — it’s confidence,
+          self-care, and self-expression. Our salon is designed to provide a premium
+          beauty experience where every detail feels elegant, relaxing, and unforgettable.
+        </p>
+
+        <ul class="about-points">
+          <li><i class="fa-solid fa-check"></i> Expert Beauty Professionals</li>
+          <li><i class="fa-solid fa-check"></i> Premium Quality Products</li>
+          <li><i class="fa-solid fa-check"></i> Hygienic & Comfortable Environment</li>
+          <li><i class="fa-solid fa-check"></i> Personalized Beauty Experience</li>
+        </ul>
+
+        <a href="#services" class="btn btn-primary">Discover Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section soft-section" id="services">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-tag">Our Services</span>
+      <h2 class="section-title">Premium Beauty Treatments</h2>
+      <p class="section-text">
+        Experience luxury beauty services designed to enhance your elegance and confidence.
+      </p>
+    </div>
+      
+  </div>
+
+    <div class="services-grid">
+
+      <!-- CARD -->
+      <div class="service-card reveal">
+
+        <div class="service-img">
+          <img src="image copy 4.png" alt="Hair Styling">
+
+          <div class="service-overlay">
+            <h3>Hair Styling</h3>
+            <p>Elegant & modern styles</p>
+            <a href="#">Explore</a>
+          </div>
+        </div>
+
+        <div class="service-icon">
+          <i class="fa-solid fa-scissors"></i>
+        </div>
+
+        <!-- Shine Effect -->
+        <div class="shine"></div>
+
+      </div>
+
+      <div class="service-card reveal">
+
+        <div class="service-img">
+          <img src="image copy 5.png" alt="Bridal Makeup">
+
+            <!-- ✅ FIX: Overlay add -->
+          <div class="service-overlay">
+            <h3>Bridal Makeup</h3>
+            <p>Flawless bridal looks crafted with precision, elegance, and timeless glam.</p>
+            <a href="#">Explore</a>
+          </div>
+        </div>
+
+          <!-- ✅ FIX: Correct icon -->
+        <div class="service-icon">
+          <i class="fa-solid fa-face-smile"></i>
+        </div>
+
+        <div class="shine"></div>
+
+      </div>
+
+        <div class="service-card reveal">
+          <!-- Image -->
+            <div class="service-img">
+              <img src="image copy 6.png" alt="Hair Styling">
+              <div class="service-overlay">
+                <h3>Party Makeup</h3>
+                <p>Soft glam to bold evening makeup tailored perfectly for your occasion.</p>
+                <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              </div>  
+            </div>
+
+          <!-- Icon -->
+            <div class="service-icon">
+              <i class="fa-solid fa-face-smile"></i>
+            </div> 
+            <div class="shine"></div> 
+        </div>
+
+        <div class="service-card reveal">
+          <!-- Image -->
+            <div class="service-img">
+              <img src="image copy 7.png" alt="Hair Styling">
+              <div class="service-overlay">
+                <h3>Skincare & Facials</h3>
+                <p>Refreshing skin treatments that leave your face radiant, nourished, and glowing.</p>
+                <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+
+          <!-- Icon -->
+            <div class="service-icon">
+              <i class="fa-solid fa-droplet"></i>
+            </div> 
+            <div class="shine"></div> 
+        </div>
+
+        <div class="service-card reveal">
+          <!-- Image -->
+            <div class="service-img">
+              <img src="image copy 8.png" alt="Hair Styling">
+              <div class="service-overlay">
+                <h3>Hair Treatments</h3>
+                <p>Keratin, rebonding, repair, and deep nourishment for silky, healthy hair.</p>
+                <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+
+          <!-- Icon -->
+            <div class="service-icon">
+              <i class="fa-solid fa-scissors"></i>
+            </div>  
+            <div class="shine"></div>
+        </div>
+
+        <div class="service-card reveal">
+          <!-- Image -->
+            <div class="service-img">
+              <img src="image copy 9.png" alt="Hair Styling">
+              <div class="service-overlay">
+                <h3>Nail Care</h3>
+                <p>Manicure and pedicure services that complete your beauty experience beautifully.</p>
+                <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+
+            </div>
+
+          <!-- Icon -->
+            <div class="service-icon">
+              <i class="fa-solid fa-hand-sparkles"></i>
+            </div>  
+            <div class="shine"></div>
+        </div>
+        <!-- Manicure & Pedicure -->
+        <div class="service-card reveal">
+          <!-- Image -->
+          <div class="service-img">
+            <img src="image copy 15.png" alt="Manicure & Pedicure">
+            <div class="service-overlay">
+              <h3>Manicure & Pedicure</h3>
+              <p>Relaxing hand & foot care treatments for soft, healthy and glowing skin.</p>
+              <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>  
+          </div>
+
+          <!-- Icon -->
+          <div class="service-icon">
+            <i class="fa-solid fa-hand-sparkles"></i>
+          </div> 
+          <div class="shine"></div> 
+        </div>
+
+
+        <!-- Laser Hair Removal -->
+        <div class="service-card reveal">
+          <!-- Image -->
+          <div class="service-img">
+            <img src="image copy 16.png" alt="Laser Hair Removal">
+            <div class="service-overlay">
+              <h3>Laser Hair Removal</h3>
+              <p>Advanced laser treatment for long-lasting smooth and hair-free skin.</p>
+              <a href="#">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>  
+          </div>
+
+          <!-- Icon -->
+          <div class="service-icon">
+            <i class="fa-solid fa-bolt"></i>
+          </div> 
+          <div class="shine"></div> 
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section soft-section" id="gallery">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-header">
+          <span class="section-tag">Gallery</span>
+          <h2 class="section-title">Our Work Speaks for Itself</h2>
+          <p class="section-text">
+            A glimpse into our salon’s artistry, showcasing the beauty transformations we create for our clients.
+          </p>
+        </div>
+        
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item large reveal">
+          <img src="image copy 10.png" alt="Gallery 1">
+          <div class="gallery-overlay"><h4>Bridal Glam</h4></div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="image copy 11.png" alt="Gallery 2">
+          <div class="gallery-overlay"><h4>Luxury Makeup</h4></div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="image copy 12.png" alt="Gallery 3">
+          <div class="gallery-overlay"><h4>Skin Glow</h4></div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="image copy 13.png" alt="Gallery 4">
+          <div class="gallery-overlay"><h4>Editorial Beauty</h4></div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="image copy 14.png" alt="Gallery 5">
+          <div class="gallery-overlay"><h4>Elegant Styling</h4></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section soft-section" id="reviews">
+    <div class="container">
+      <div class="services-header reveal">
+        <div class="section-header">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">What Our Clients Say</h2>
+          <p class="section-text">
+            Hear from our clients about their luxurious beauty experiences at Noor Salon.
+          </p>
+        </div>
+        
+      </div>
+
+      <div class="testimonials-wrap">
+        <div class="testimonial-card reveal">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>“Absolutely loved the bridal makeup and hairstyle. Everything looked elegant, clean, and so professionally done.”</p>
+          <div class="client">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client">
+            <div>
+              <h4>Sarah Khan</h4>
+              <span>Bridal Client</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>“The salon environment is so relaxing and luxurious. My facial and hair treatment experience was genuinely amazing.”</p>
+          <div class="client">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client">
+            <div>
+              <h4>Areeba Ali</h4>
+              <span>Regular Client</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>“Everything from the styling to the service felt premium. Highly recommended for party makeup and hair styling.”</p>
+          <div class="client">
+            <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Client">
+            <div>
+              <h4>Hania Noor</h4>
+              <span>Party Makeup Client</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section class="section soft-section" id="booking">
+    <div class="container booking-grid">
+      <div class="booking-info reveal">
+        <span class="section-tag" style="color:#f5d7e2;">Book Now</span>
+        <h2>Your Beauty Appointment Starts Here</h2>
+        <p>
+          Reserve your salon experience and let us create a personalized beauty session
+          designed just for you — elegant, relaxing, and unforgettable.
+        </p>
+
+        <ul class="booking-list">
+          <li><i class="fa-solid fa-clock"></i> Mon - Sat: 10:00 AM - 9:00 PM</li>
+          <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+          <li><i class="fa-solid fa-location-dot"></i> Beauty Street, Your City</li>
+          <li><i class="fa-solid fa-heart"></i> Bridal, Hair, Makeup & Skincare</li>
+        </ul>
+      </div>
+
+      <div class="booking-form reveal">
+        <h3>Book Appointment</h3>
+        <form>
+          <div class="form-group">
+            <input type="text" placeholder="Your Full Name" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="Phone Number" required>
+          </div>
+          <div class="form-group">
+            <select required>
+              <option value="">Select Service</option>
+              <option>Hair Styling</option>
+              <option>Bridal Makeup</option>
+              <option>Party Makeup</option>
+              <option>Facial / Skincare</option>
+              <option>Hair Treatment</option>
+              <option>Nail Care</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <input type="date" required>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Additional Details"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Booking</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section soft-section">
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>Ready for Your Beauty Experience?</h2>
+        <p>
+          Book your appointment today and let us bring out your most confident,
+          radiant, and beautiful self with expert care and timeless elegance.
+        </p>
+        <a href="#booking" class="btn btn-primary">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about reveal">
+          <a href="#" class="logo">
+            <div class="logo-icon">
+              <i class="fa-solid fa-spa"></i>
+            </div>
+            <div>
+              <h2>Aura Beauty Studio</h2>
+              <span>Beauty • Hair • Makeup</span>
+            </div>
+          </a>
+          <p>
+            A luxury beauty destination where elegance, confidence, and self-care
+            come together in every detail.
+          </p>
+          <div class="socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col reveal">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col reveal">
+          <h4>Services</h4>
+          <ul>
+            <li>Hair Styling</li>
+            <li>Bridal Makeup</li>
+            <li>Facials</li>
+            <li>Hair Treatments</li>
+          </ul>
+        </div>
+
+        <div class="footer-col reveal">
+          <h4>Contact</h4>
+          <ul>
+            <li>+92 300 1234567</li>
+            <li>info@noorsalon.com</li>
+            <li>Beauty Street, Your City</li>
+            <li>Mon - Sat: 10AM - 9PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © 2026 Aura Beauty Studio. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a href="https://wa.me/923XXXXXXXXX" class="whatsapp-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <a href="#home" class="top-btn" id="topBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <script>
+    // Mobile Menu
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuOverlay = document.getElementById('menuOverlay');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    function openMenu() {
+      mobileMenu.classList.add('active');
+      menuOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      mobileMenu.classList.remove('active');
+      menuOverlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    menuToggle.addEventListener('click', openMenu);
+    menuOverlay.addEventListener('click', closeMenu);
+    mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+    // Hero Slider
+    const slides = document.querySelectorAll('.hero-slide');
+    let currentSlide = 0;
+
+    setInterval(() => {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }, 3500);
+
+    // Scroll Reveal
+    const reveals = document.querySelectorAll('.reveal');
+
+    function revealOnScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+
+      reveals.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+
+        if (top < triggerBottom) {
+          el.classList.add('active');
+        }
+      });
+    }
+    window.addEventListener("load", () => {
+      document.getElementById("loader").style.display = "none";
+    });
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+    window.addEventListener("load", () => {
+      document.body.classList.add("loaded");
+    });
+  </script>
+  <script>
+    // Booking Form Submission (Example)
+    const bookingForm = document.querySelector('.booking-form form');
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you for booking! We will contact you soon.');
+      bookingForm.reset();
+    });
+</script>
+
+</body>
+</html>
